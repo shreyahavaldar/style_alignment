@@ -1,0 +1,753 @@
+StartDate,EndDate,Status,IPAddress,Progress,Duration (in seconds),Finished,RecordedDate,ResponseId,RecipientLastName,RecipientFirstName,RecipientEmail,ExternalReference,LocationLatitude,LocationLongitude,DistributionChannel,UserLanguage,Q1,Q142,Q8,Q61,Q62,Q63,Q64,Q65,Q66,Q67,Q68,Q69,Q70,Q71,Q72,Q73,Q74,Q75,Q76,Q77,Q78,Q79,Q80,Q81,Q82,Q83,Q84,Q85,Q86,Q87,Q88,Q89,Q90,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,Q11,Q12,Q13,Q14,Q15,Q16,Q17,Q18,Q19,Q20,Q21,Q22,Q23,Q24,Q25,Q26,Q27,Q28,Q29,Q30,Q31,Q32,Q33,Q34,Q35,Q36,Q37,Q38,Q39,Q40,Q41,Q42,Q43,Q44,Q45,Q46,Q47,Q48,Q49,Q50,Q51,Q52,Q53,Q54,Q55,Q56,Q57,Q58,Q59,Q60,Q2,Q3,Q3_4_TEXT,Q4,Q5,Q5_6_TEXT,Q6,Q7,Q1
+Start Date,End Date,Response Type,IP Address,Progress,Duration (in seconds),Finished,Recorded Date,Response ID,Recipient Last Name,Recipient First Name,Recipient Email,External Data Reference,Location Latitude,Location Longitude,Distribution Channel,User Language,"Welcome! In addition to English, what language are you completely fluent in? If completely fluent in multiple, please select the one you speak more frequently.",What is your Prolific ID?,"Background
+
+Formality is influenced by social and cultural norms. Because of this, translating from one language to another can change formality levels. A direct word-for-word translation does not guarantee that the formality level of the translated text will match the formality level of the original text.
+
+
+
+Instructions
+
+In this survey, you will be asked to analyze translations between English and another language and determine which translation better preserves formality.
+
+
+
+Important Note
+
+Keep in mind some translations you see will contain new or modified information to reflect the formality of the original text better.
+
+
+
+------------------------------
+
+
+
+Please select all of the following that are TRUE about formality. You must get this question correct to advance to the rest of the survey!","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: That would be a kickass title and right on track!
+
+Translation options:
+
+Option A: Isso seria um título incrível e totalmente no caminho certo!
+
+Option B: Seria um título maneiro e bem na mosca!","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: simply buy her something she wants for a long time...she'll definately chill down
+
+Translation options:
+
+Option A: simplesmente compre para ela algo que ela quer há muito tempo... ela certamente vai se acalmar.
+
+Option B: simplesmente compre pra ela algo que ela quer há muito tempo...ela vai se acalmar com certeza","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: BTW, I'm disgusted and will soon be leaving.
+
+Translation options:
+
+Option A: Aliás, tô enojado e logo vou cair fora.
+
+Option B: Aliás, estou enojado e em breve estarei saindo.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: What I will tell you is this REAL men are fantastic and are nothing like that.
+
+Translation options:
+
+Option A: O que vou te contar é o seguinte: homens DE VERDADE são fantásticos e não são nada como isso.
+
+Option B: O que eu vou te dizer é isso, homens DE VERDADE são fantásticos e não tem nada a ver com isso.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: like saying all that suppose to change the way i feel about them.
+
+Translation options:
+
+Option A: como dizer que tudo isso deveria mudar a maneira como me sinto sobre eles.
+
+Option B: como se falar tudo isso fosse mudar o que eu sinto por eles.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: Go look up some e e cummings  There's tons of good poetry that guys like.
+
+Translation options:
+
+Option A: Vá procurar alguns trabalhos de e e cummings. Há toneladas de boa poesia que caras gostam.
+
+Option B: Vai pesquisar um pouco sobre e e cummings. Tem muita poesia boa que os caras curtem.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: I don't think you wanna be Tina again.
+
+Translation options:
+
+Option A: Acho que você não quer ser a Tina de novo.
+
+Option B: Eu não acho que você queira ser a Tina novamente.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: I am unsure of the correct name, perhaps its The Pussycat Babes?
+
+Translation options:
+
+Option A: Não tenho certeza do nome correto, talvez seja The Pussycat Babes?
+
+Option B: Estou em dúvida sobre o nome correto, talvez seja As Gatinhas Bebês?","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: That is stupid. Please be quiet and get a beta question.
+
+Translation options:
+
+Option A: Isso é bobo. Por favor, fique quieto e traga uma pergunta de caráter experimental.
+
+Option B: Isso é estúpido. Por favor, fique quieto e traga uma pergunta beta.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: I am not saying that it is correct but rather that is how it is done sometimes.
+
+Translation options:
+
+Option A: Não estou dizendo que é correto, mas sim que é assim que às vezes é feito.
+
+Option B: Não estou afirmando que seja certo, mas sim, que por vezes é feito desta maneira.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: The man doesn't always have to make the first move.
+
+Translation options:
+
+Option A: O homem não precisa sempre dar o primeiro passo.
+
+Option B: O homem nem sempre precisa tomar a iniciativa primeiro.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: Make up can make celebrities look silly.
+
+Translation options:
+
+Option A: A maquiagem pode fazer com que as celebridades pareçam ridículas.
+
+Option B: Maquiagem pode fazer celebridades parecerem bobas.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: You  think that you want to have sex with your bf.
+
+Translation options:
+
+Option A: Achas que queres fazer sexo com o teu namorado.
+
+Option B: Você acha que quer ter relações sexuais com seu namorado.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: A website that allows one to buy tickets to a movie screening.
+
+Translation options:
+
+Option A: Um site que permite a alguém comprar ingressos para uma sessão de cinema.
+
+Option B: Um site que permite a compra de ingressos para exibição de um filme.","Consider the following translations from English to Portuguese. Please select the translation that best matches the formality level of the original text.
+
+Original text: I do not really think so, it depends on what size you are.
+
+Translation options:
+
+Option A: Na verdade, eu não acredito tanto nisso, depende muito do seu tamanho.
+
+Option B: Eu realmente não acho isso, depende do tamanho que você tem.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Infelizmente vc precisa curtir a fossa, ate ela cessar completamente.
+
+Translation options:
+
+Option A: Unfortunately, you need to wallow in your misery, until it completely ceases.
+
+Option B: Sadly, you gotta ride out your slump till it totally ends.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: tanto faz o tipo de boca desde q o produto em geral seja bom ;x
+
+Translation options:
+
+Option A: it doesn't matter the type of mouth as long as the product in general is good ;x
+
+Option B: doesn't matter what kind of lips as long as the product overall is good ;x","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Também acho que o SILVINO faz falta aqui.
+
+Translation options:
+
+Option A: I also think that SILVINO is missed here.
+
+Option B: I also think we're really missing SILVINO around here.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: a loucura que já fiz e depois me arrependi foi fazer faculdade ao mesmo tempo trabalhar e treinar basquetebol.
+
+Translation options:
+
+Option A: The craziest thing I've ever done and then regretted was going to college, working, and training in basketball all at the same time.
+
+Option B: the crazy thing I've done and regretted later was going to college while working and training basketball.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: neste momento a menina nasceu e a mãe toda empolgada perguntou, que nome daremos.
+
+Translation options:
+
+Option A: At this moment the girl was born, and the excited mother asked, what name shall we give her?
+
+Option B: right now the girl was born and the excited mom asked, what name are we gonna give her.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Se ficar querendo agradar a mae ,quem vai ficar infeliz é voce.
+
+Translation options:
+
+Option A: If you keep trying to please your mother, the one who will end up unhappy is you.
+
+Option B: If you keep trying to please your mom, you're the one who's gonna end up unhappy.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Não é fácil, mas uma dica eu lhe dou, nunca pegue no pé dele, nunca mesmo.
+
+Translation options:
+
+Option A: It's not easy, but here's a tip I give you, never nag him, never ever.
+
+Option B: It ain't easy, but here's a tip for you, never get on his case, like never ever.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Foi quando acessei o site mesmo, a minha primeira pergunta foi sobre o final da belíssima novela.
+
+Translation options:
+
+Option A: That was when I accessed the website myself, my first question was about the end of the beautiful soap opera.
+
+Option B: When I first visited the website, my initial question was about the end of the magnificent soap opera.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Que tu gostas muito dele e é uma questão dele respeitar os seus sentimentos.
+
+Translation options:
+
+Option A: That you care deeply for him is certain, and it is up to him to respect your feelings.
+
+Option B: That you are very fond of him and it's a matter of him respecting your feelings.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Porque alguns são tolos, não sabem o que quer e não dão valor para quem está ao seu lado.
+
+Translation options:
+
+Option A: Because some are fools, they don't know what they want and don't value who's beside them.
+
+Option B: Because some are fools, they don't know what they want and don't appreciate who is by their side.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Não se engane de que ele vai terminar seu atual relacionamento para poder ter um relacionamento com você, pois esses casos são muito raros.
+
+Translation options:
+
+Option A: Do not be misled into thinking that he will end his current relationship to be able to have a relationship with you, as such cases are very rare.
+
+Option B: Don't be fooled into thinking he will end his current relationship to be with you, these cases are very rare.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Eu apenas sei que fico mais bonita quando o tempo está frio.
+
+Translation options:
+
+Option A: I just know I look cuter when it's cold out.
+
+Option B: I just know that I look prettier when the weather is cold.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Gosto dos dois, mas ficarei por pouco tempo, por isso estou aproveitando enquanto posso.
+
+Translation options:
+
+Option A: I like both, but I will be staying for a short time, that’s why I’m making the most of it while I can.
+
+Option B: I like both, but I will be here for a short time, so I am enjoying it while I can.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Tenho em mente que, fico muito mais bonita em dias de frio.
+
+Translation options:
+
+Option A: I'm of the mindset that, I look much prettier on cold days.
+
+Option B: I bear in mind that, I look much more beautiful on cold days.","Consider the following translations from Portuguese to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Que situação desconfortante, posso afirmar que já passeio por isso, mas atualmente sou muito feliz. Conheci outra pessoa e nos casamos.
+
+Translation options:
+
+Option A: What an uncomfortable situation, I can say I've been through that, but now I'm very happy. I met someone else and we got married.
+
+Option B: What an uncomfortable situation, I can assure you that I've been through it, but currently I am very happy. I met someone else and we got married.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: i wouldn't put up with it if he says he wants to marry me, because marriage is permanent.
+
+Translation options:
+
+Option A: je le supporterais pas s'il dit qu'il veut m'épouser, parce que le mariage, c'est pour toujours.
+
+Option B: Je ne le supporterais pas s'il dit qu'il veut m'épouser, car le mariage est permanent.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: I would think nice guys like to hang out at nice places....how about your house?
+
+Translation options:
+
+Option A: Je pense que les gars sympas aiment traîner dans des endroits sympas....genre, chez toi ?
+
+Option B: Je penserais que les gentils garçons aiment traîner dans de beaux endroits... que dirais-tu de ta maison ?","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: Let your heart decided which guy you should pick
+
+Translation options:
+
+Option A: Laisse ton cœur choisir le mec que tu devrais prendre.
+
+Option B: Laisse ton cœur décider quel garçon tu devrais choisir","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: Stay there, while the staying is good, unless they are abusive in some way, then it isnt true love!
+
+Translation options:
+
+Option A: Reste là, tant que c'est cool d'y rester, sauf s'ils sont méchants d'une manière ou d'une autre, là ce n'est pas du vrai amour!
+
+Option B: Restez là, tant que le séjour est agréable, à moins qu'ils ne soient abusifs d'une manière ou d'une autre, alors ce n'est pas vraiment de l'amour!","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: girls say they love gifts but never use or take care of what you give them.
+
+Translation options:
+
+Option A: les filles disent qu'elles aiment les cadeaux mais n'utilisent jamais ou ne prennent pas soin de ce que vous leur donnez.
+
+Option B: Les meufs disent qu'elles kiffent les cadeaux mais n'utilisent jamais ou prennent soin de ce qu'on leur donne.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: Just go up and tell her.
+
+Translation options:
+
+Option A: Monte simplement et dis-le lui.
+
+Option B: Il suffit d'aller lui dire.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: you could ask any questions you like, if you know the girl.
+
+Translation options:
+
+Option A: vous pourriez poser toutes les questions que vous voulez, si vous connaissez la fille.
+
+Option B: tu pourrais poser toutes les questions que tu veux, si tu connais la meuf.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: You could post your information to a website online so people could listen to it. You would just need to search for a website that allows file hosting.
+
+Translation options:
+
+Option A: Tu pourrais publier tes informations sur un site internet pour que les gens puissent l'écouter. Il te suffirait de chercher un site qui permet l'hébergement de fichiers.
+
+Option B: Vous pourriez poster vos informations sur un site internet en ligne afin que les gens puissent l'écouter. Vous auriez simplement besoin de rechercher un site qui permet l'hébergement de fichiers.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: As long as you like the music the band plays then why would it matter on which age group is targeted for focus?
+
+Translation options:
+
+Option A: Tant que tu aimes la musique que le groupe joue, pourquoi cela importerait-il quel groupe d'âge est visé en priorité ?
+
+Option B: Tant que vous aimez la musique que le groupe joue, pourquoi cela aurait-il de l'importance sur quel groupe d'âge est ciblé ?","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: I believe that you are the only one who is sorry about the outcome, however, I appreciate the two points that you provided to me.
+
+Translation options:
+
+Option A: Je crois que vous êtes le seul à regretter le résultat, cependant, j'apprécie les deux points que vous m'avez fournis.
+
+Option B: Je crois que tu es le seul à être désolé du résultat, cependant, j'apprécie les deux points que tu m'as fournis.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: It suddenly becomes about them, and not about you.
+
+Translation options:
+
+Option A: Cela devient soudainement à propos d'eux, et non de toi.
+
+Option B: Cela devient soudainement à leur sujet, et non à votre sujet.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: She is an arabian super star singer. She's got many successful songs like 'ya salam,nos nos'.
+
+Translation options:
+
+Option A: Elle est une super star arabique de la chanson. Elle a plusieurs chansons à succès comme 'ya salam, nos nos'.
+
+Option B: Elle est une super star de la chanson arabe. Elle a beaucoup de chansons à succès comme 'ya salam, nos nos'.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: I want you to be cautious of having standards that are too high.
+
+Translation options:
+
+Option A: Je veux que tu fasses preuve de prudence en ayant des normes trop élevées.
+
+Option B: Je veux que vous fassiez attention à ne pas avoir des normes trop élevées.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: I would say, go flow with your heart. That is my best advice right now.
+
+Translation options:
+
+Option A: Je dirais, va, suis ton cœur. C'est mon meilleur conseil en ce moment.
+
+Option B: Je dirais, laisse-toi guider par ton cœur. C'est mon meilleur conseil pour le moment.","Consider the following translations from English to French. Please select the translation that best matches the formality level of the original text.
+
+Original text: The group NOFX- 'Please Stop..my Mom', and the Buzzcocks- 'Ever Fallen in Love'.
+
+Translation options:
+
+Option A: Le groupe NOFX - 'Please Stop..my Mom', et les Buzzcocks - 'Ever Fallen in Love'.
+
+Option B: Le groupe NOFX- 'S'il te plaît, arrête..ma maman', et les Buzzcocks- 'Déjà tombé amoureux'.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Mourir pour l'être qu l'on aime, tout donner sans rien reçevoir en retour, sans même demander qqch en retour.
+
+Translation options:
+
+Option A: To die for the one we love, to give everything without receiving anything in return, without even asking for anything in return.
+
+Option B: Dying for the one you love, giving everything without getting anything in return, not even asking for something in return.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Moi de mon côté je lui épluche ses clémentines il aime pas çà !!
+
+Translation options:
+
+Option A: As for me, I peel his clementines because he doesn't like doing it!
+
+Option B: For my part, I peel his clementines for him, he doesn't like that stuff!!","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Ne jamais faire dependre son bien etre d'une chose exterieur.
+
+Translation options:
+
+Option A: Never let your happiness rely on something outside of you.
+
+Option B: Never depend on an external thing for your well-being.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: on ne peut pas se juger sois méme,c'est l'avis des autres qui comptent
+
+Translation options:
+
+Option A: you can't judge yourself, it's what others think that matters.
+
+Option B: One cannot judge oneself, it is the opinions of others that count.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: C'est pas vrai - t'es encore un mytho- c'est l'heure d'aller dormir maintenant
+
+Translation options:
+
+Option A: No way - you're still full of it - it's time to hit the sack now.
+
+Option B: That's not true - you're still a liar - it's time to go to sleep now.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: J'espère car je ne suis plus tout jeune
+
+Translation options:
+
+Option A: I'm hoping so cause I ain't exactly a spring chicken anymore.
+
+Option B: I hope so, for I am no longer very young.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: APPAREMMENT ON EST PA DU MEME MONDE
+
+Translation options:
+
+Option A: Seems like we're not from the same world.
+
+Option B: APPARENTLY WE'RE NOT FROM THE SAME WORLD","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Ce qui les intéressent pour la plupart, heureusement pas pour tous, c'est le fait que tu sois métisse.
+
+Translation options:
+
+Option A: What interests them for the most part, fortunately not for all, is the fact that you are of mixed race.
+
+Option B: What interests most of them, thankfully not all, is the fact that you're mixed race.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Il faut donner du plaisir et en recevoir, sans quoi nous risquons de paraître idiot.
+
+Translation options:
+
+Option A: We gotta give joy and get some in return, otherwise we might end up looking like dummies.
+
+Option B: We must give pleasure and receive it, otherwise we run the risk of appearing foolish.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: L'expérience que vous avez vécue va vous permettre de mûrir.
+
+Translation options:
+
+Option A: The experience you have gone through will allow you to mature.
+
+Option B: The experience you've gone through is gonna help you grow.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Mourir pour l'être que l'on aime, tout donner sans rien recevoir en retour, sans même demander quelque chose en retour.
+
+Translation options:
+
+Option A: To perish for the one you cherish, to give everything without receiving anything in return, without even expecting anything in return.
+
+Option B: To die for the one we love, to give everything without receiving anything in return, without even asking for something in return.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: C'est la personne en qui je fais le plus confiance au monde, de plus, nous parlons beaucoup, on se dit tout !
+
+Translation options:
+
+Option A: This is the person I trust the most in the world, furthermore, we talk a lot, we tell each other everything!
+
+Option B: They are the person I trust most in the world, plus we talk a lot, we tell each other everything!","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Il ne faut pas se mettre en colère mais plutôt agir.
+
+Translation options:
+
+Option A: One should not give in to anger, but rather choose to act.
+
+Option B: One must not get angry, but rather take action.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Ça peut servir si tu cherches quelqu'un. Dans le cas contraire, ça ne sert à rien.
+
+Translation options:
+
+Option A: This could come in handy if you're looking for someone. If otherwise, it's no use.
+
+Option B: It can be useful if you're looking for someone. Otherwise, it's useless.","Consider the following translations from French to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Au milieu de mon salon, tout simplement. Tout se fait sans bagarre.
+
+Translation options:
+
+Option A: Right in the middle of my living room, quite simply. Everything happens without a fuss.
+
+Option B: Right in the middle of my living room, plain and simple. Everything gets done without a fight.","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: I would think nice guys like to hang out at nice places....how about your house?
+
+Translation options:
+
+Option A: Penserei che ai bravi ragazzi piaccia frequentare bei posti...che ne dici della tua casa?
+
+Option B: Penserei che ai bravi ragazzi piace andare nei bei posti...che ne dici di casa tua?","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: it really depends on what you think it is.
+
+Translation options:
+
+Option A: davvero dipende da quello che pensi tu sia.
+
+Option B: dipende davvero da cosa pensi che sia.","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: My girlfriend used to get jealous fairly often...
+
+Translation options:
+
+Option A: La mia ragazza aveva l'abitudine di ingelosirsi abbastanza spesso...
+
+Option B: La mia ragazza si ingelosiva abbastanza spesso...","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: OuT TO DINNER is always good....but dont take her to ur house...take her OUT
+
+Translation options:
+
+Option A: Andare a CENA è sempre ok....ma nn la portare a casa tua...portala FUORI
+
+Option B: Andare a CENA fuori è sempre una buona idea...ma non portarla a casa tua...portala FUORI","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: and give love marks........... we just love it
+
+Translation options:
+
+Option A: e dai marchi di amore........... lo adoriamo semplicemente
+
+Option B: e dai baci d'amore........... ci piace tanto!!!","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: Unchained Melody by The Rightous Brothers
+
+Translation options:
+
+Option A: Melodia Senza Catene dei Fratelli Giusti
+
+Option B: Melodia Svincolata dei Righteous Brothers","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: when you get right down to it its amazing how much abuse a woman can take.
+
+Translation options:
+
+Option A: quando ci pensi bene, è incredibile quanta roba pesante una donna riesce a sopportare.
+
+Option B: Quando ci si ferma a pensarci, è stupefacente quanto abuso una donna possa sopportare.","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: You could post your information to a website online so people could listen to it. You would just need to search for a website that allows file hosting.
+
+Translation options:
+
+Option A: Potresti pubblicare le tue informazioni su un sito web online così le persone potrebbero ascoltarle. Dovresti solo cercare un sito che permette l'hosting di file.
+
+Option B: Potresti pubblicare le tue informazioni su un sito web online in modo che le persone possano ascoltarle. Dovresti solo cercare un sito web che permetta l'hosting di file.","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: A truer statement has never been spoken than love can make one a hostage, are you interested in repeating it?
+
+Translation options:
+
+Option A: Non è mai stata pronunciata un'affermazione più vera: l'amore può rendere una persona ostaggio. Sei interessato a ripeterla?
+
+Option B: Non è mai stata pronunciata una dichiarazione più vera del fatto che l'amore può rendere uno schiavo, sei interessato a ripeterla?","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: I really did like her. It wouldn't even matter that much who won, as long as it wasn't stuck up Jade.
+
+Translation options:
+
+Option A: Lei mi piaceva davvero. Non avrebbe importato molto chi avesse vinto, fintanto che non fosse la presuntuosa Jade.
+
+Option B: Le volevo davvero bene. Non importerebbe nemmeno tanto chi avrebbe vinto, purché non fosse l'arrogante Jade.","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: If a woman has an attraction to you she will act shy and will look at you frequently.
+
+Translation options:
+
+Option A: Se una donna è attratta da te, si comporterà in modo timido e ti guarderà spesso.
+
+Option B: Se una donna prova attrazione per te, agirà in modo timido e ti guarderà spesso.","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: As long as you like the music the band plays then why would it matter on which age group is targeted for focus?
+
+Translation options:
+
+Option A: Finché ti piace la musica che suona la band, perché dovrebbe importarti a quale fascia di età è rivolta l'attenzione?
+
+Option B: Finché la musica suonata dalla band ti piace, perché dovrebbe interessarti a quale fascia d'età è diretto il loro focus?","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: I do not know what their operating hours are, however, I can give you their phone number.
+
+Translation options:
+
+Option A: Non so quali siano i loro orari di apertura, tuttavia, posso darti il loro numero di telefono.
+
+Option B: Non conosco il loro orario di lavoro, tuttavia, posso darvi il loro numero di telefono.","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: Do not take this personally, but it is almost 2006. You need to catch up with the times, please.
+
+Translation options:
+
+Option A: Non prendere questo a livello personale, ma siamo quasi nel 2006. Devi tenere il passo con i tempi, per favore.
+
+Option B: Non prenderla personalmente, ma siamo quasi nel 2006. Devi aggiornarti, per favore.","Consider the following translations from English to Italian. Please select the translation that best matches the formality level of the original text.
+
+Original text: Have her send you a picture first, and then send her your picture.
+
+Translation options:
+
+Option A: Le chieda di inviarle prima una foto, e dopo mandi lei la sua foto.
+
+Option B: Falle inviare prima a te una foto, e poi invia a lei la tua foto.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: ma' a volte anche una mezzoretta eslcuso i preliminari.
+
+Translation options:
+
+Option A: but sometimes it's like a half hour, not counting the foreplay.
+
+Option B: But sometimes even half an hour excluding the preliminaries.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: ma possibile che non abbiate altro da fare che desiderare d'esser contattati su msn???usciteeee!!!!!!
+
+Translation options:
+
+Option A: Is it possible that you have nothing else to do but wish to be contacted on MSN??? Get out!!!!!!
+
+Option B: Seriously, you got nothing better to do than wanting to be hit up on MSN???? Get outta here!!!!!","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: non avere amici che non siano alla tua altezza
+
+Translation options:
+
+Option A: do not have friends who are not up to your standard
+
+Option B: Don't be friends with people who aren't on your level.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: se sei omnitel iscriviti al 190 e 10 sms gratuiti al giorno ce li hai.
+
+Translation options:
+
+Option A: If you are an Omnitel subscriber, sign up for 190 and you will receive 10 free text messages daily.
+
+Option B: if you're with Omnitel, sign up for 190 and get 10 free texts a day.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Mi sembra che qua nessuno pensa al FIGLIO CHE ARRIVERA'.
+
+Translation options:
+
+Option A: It seems to me that no one here is thinking about THE CHILD THAT WILL ARRIVE.
+
+Option B: Seems like no one here is thinking about the KID WHO'S COMING.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Siete amici, capita di avere il cosi detto ""Amico per la pelle"",  l'Amicone.
+
+Translation options:
+
+Option A: You're friends, ya know, the so-called ""BFF"" kind, the buddy.
+
+Option B: You are friends, it happens to have the so-called ""Best Friend"", the big buddy.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: evidentemente nn sei il suo tipo bello ke vuoi esse
+
+Translation options:
+
+Option A: obviously you're not her type, no matter how handsome you want to be
+
+Option B: clearly u're not her type no matter how hot u think u are","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Anche per me. Infatti sono quasi dieci anni che, nonostante io abbia altre storie, penso sempre a lei.
+
+Translation options:
+
+Option A: Same for me. In fact, it's been almost ten years that, even though I've had other relationships, I still always think about her.
+
+Option B: The same goes for me. In fact, it's been almost ten years that, despite having other relationships, I always think of her.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Le paranoie mentali sono utili solo a generare inutili ansie, magari anche infondate, per un qualcosa che probabilmente viene frainteso.
+
+Translation options:
+
+Option A: Mental paranoia is only useful in creating unnecessary anxiety, perhaps even unfounded, for something that is probably misunderstood.
+
+Option B: Mental paranoia serves only to generate needless anxieties, perhaps even unfounded, over something that is likely misunderstood.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Andandotene dimostreresti debolezza e paura. Dovresti invece adoperarti per risolvere i tanti problemi che sostieni di avere.
+
+Translation options:
+
+Option A: Leaving would demonstrate weakness and fear. Instead, you should strive to solve the many problems you claim to have.
+
+Option B: By leaving, you'd be showing weakness and fear. Instead, you should make an effort to resolve the many problems you claim to have.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Se mi si conduce all'esasperazione non mi tiro indietro, rispondo a tono utilizzando buone e cattive maniere.
+
+Translation options:
+
+Option A: If I am pushed to the brink, I won't back down. I respond accordingly, using both good and bad manners.
+
+Option B: If you push me to the edge, I don't back down. I respond in kind, using both good and bad manners.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: C'è da sottolineare che nonostante il caso ""calciopoli"", è partendo sfavoriti, partita dopo partita sono riusciti a vincere il campionato mondiale.
+
+Translation options:
+
+Option A: It's worth noting that despite the ""Calciopoli"" scandal, they started playing as underdogs, but match after match, they managed to win the world championship.
+
+Option B: It must be emphasized that despite the ""calciopoli"" scandal, starting as underdogs, game after game they managed to win the world championship.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Credo totalmente a quel che dici e ti dirò un proverbio che trovo molto esplicativo: ""Fa' del bene e dimenticalo. Fa' del male e ricordalo!""
+
+Translation options:
+
+Option A: I totally believe in what you say and I'll tell you a proverb that I find very explanatory: ""Do good and forget it. Do wrong and remember it!""
+
+Option B: I wholeheartedly believe in what you say and will share a proverb that I find very enlightening: ""Do good and forget it. Do wrong and remember it!""","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: Siamo coetanei, abbiamo fatto lo stesso percorso. Dovremmo pensare similmente.
+
+Translation options:
+
+Option A: We are contemporaries, we have followed the same path. We should think similarly.
+
+Option B: We're the same age, we've had the same journey. We should think alike.","Consider the following translations from Italian to English. Please select the translation that best matches the formality level of the original text.
+
+Original text: La mole di pensieri che hai in testa non fa altro che agitarti anche quando non necessario, è possibile che alla base ci sia un fraintendimento.
+
+Translation options:
+
+Option A: The multitude of thoughts in your head does nothing but agitate you, even when it's not necessary. There might be a misunderstanding at the root of it.
+
+Option B: The swarm of thoughts in your head does nothing but unrest you even when it's not necessary, it's possible that a misunderstanding might be at the root of it all.",Please enter your age in years.,What is your gender identity? - Selected Choice,What is your gender identity? - Self describe: - Text,Are you Hispanic or Latinx?,What race do you consider yourself? Please check all that apply. - Selected Choice,What race do you consider yourself? Please check all that apply. - Other: - Text,What is the highest level of schooling that you have completed or the highest degree you have received?,What is your individual or combined household income?,Please let us know if you have any comments or concerns.
+2/11/2025 12:36:53,2/11/2025 12:48:06,0,161.230.22.180,100,673,1,2/11/2025 12:48:06,R_8mhE8IkN614agTL,,,,,41.2579,-8.7243,anonymous,EN,1,5ecd21dec04cca02c9032485,"1,3,5,6",1,2,2,2,1,1,1,1,2,1,1,2,1,2,2,1,1,1,1,1,1,2,1,1,1,1,2,1,2,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,26,2,,1,5,,7,3,Nothing to report. 
+2/11/2025 12:42:23,2/11/2025 13:00:08,0,86.166.59.169,100,1064,1,2/11/2025 13:00:08,R_8yEybWIESoetEHf,,,,,51.4537,-0.232,anonymous,EN,1,638a8c63c74f91261108cebf,"1,3,5,6",2,1,1,2,1,1,2,1,2,2,1,2,2,2,2,1,2,2,1,1,1,1,1,2,2,1,1,1,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,27,2,,0,5,,7,3,"most of the sentences seemed to be brazillian portuguese, while a few were more european portuguese. i think that's worse noting as well as some of the translations were really odd"
+2/11/2025 13:48:28,2/11/2025 14:00:28,0,84.91.113.82,100,720,1,2/11/2025 14:00:29,R_2DTiIDRfs7YzjLc,,,,,40.6642,-7.9072,anonymous,EN,1,6150ca3f37e1fe330f70311d,"1,3,5,6",2,1,1,2,1,2,1,2,2,1,1,1,1,1,2,1,1,1,1,2,1,1,2,2,2,1,2,1,2,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,23,1,,0,5,,6,4,
+2/11/2025 12:46:51,2/11/2025 12:56:07,0,178.38.173.3,100,556,1,2/11/2025 12:56:08,R_8PdDnCh9bWJC1O8,,,,,46.5378,6.622,anonymous,EN,2,6143273ed573af378dd0a0cb,"1,3,5,6",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,1,2,1,1,2,2,1,1,2,1,1,2,1,2,1,1,1,1,1,1,2,1,2,1,2,2,2,2,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,44,2,,0,5,,3,4,
+2/11/2025 13:25:02,2/11/2025 13:44:16,0,23.233.155.35,100,1154,1,2/11/2025 13:44:17,R_6hA4KAkwd8dnM1X,,,,,45.51,-73.5665,anonymous,EN,2,663932fbad731041c66eb85d,"1,3,5,6",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,1,2,2,2,2,2,1,1,2,1,2,2,2,2,1,1,1,1,2,2,2,2,2,2,2,1,2,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,44,2,,0,5,,7,10,"The use of the word ""meuf"" for ""girl"" is pretty niche slang, and very regional. Mostly I rejected statements where it was included. Without this word, I could have change my answer a couple of time. "
+2/11/2025 13:03:04,2/11/2025 13:23:50,0,178.51.136.130,99,1245,0,2/11/2025 14:07:29,R_2Ec8FUBEbK0DMkd,,,,,50.4102,4.4472,anonymous,EN,2,5ee1e7cbe22cf201c7afe3ee,"1,3,5,6",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,1,2,1,1,2,2,2,1,2,1,1,2,1,2,1,1,1,1,1,1,2,1,1,1,2,1,2,2,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,32,1,,0,5,,1,2,
+2/11/2025 12:55:06,2/11/2025 13:09:44,0,93.65.152.15,100,878,1,2/11/2025 13:09:45,R_2X0sMff2WcDhJ6Y,,,,,42.9578,13.8857,anonymous,EN,3,5c45ad3793f3690001c46767,"1,3,5,6",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,2,1,2,1,2,1,1,1,1,1,1,1,2,2,1,1,1,1,1,2,1,2,2,1,1,1,2,1,2,44,1,,0,5,,6,4,
+2/11/2025 12:47:14,2/11/2025 12:56:53,0,151.67.154.146,99,578,0,2/11/2025 13:26:12,R_8x7MKDx7jXvPhcJ,,,,,44.6534,10.9231,anonymous,EN,3,5ff4a242cbe069bc27d9278b,"1,3,5,6",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,2,1,2,1,1,2,2,1,1,2,1,1,2,2,2,2,1,1,2,1,2,2,1,2,2,1,1,2,2,48,1,,0,5,,2,4,
+2/11/2025 13:39:50,2/11/2025 14:05:57,0,79.42.223.114,100,1567,1,2/11/2025 14:05:58,R_8uU0iSnA0xjTvIz,,,,,41.8905,12.5127,anonymous,EN,3,5e7a2fc429c35307d86105a1,"1,3,5,6",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,2,2,2,1,2,2,2,2,1,2,1,1,2,2,1,1,1,1,1,1,1,1,1,2,1,2,2,1,1,30,1,,0,5,,7,9,
